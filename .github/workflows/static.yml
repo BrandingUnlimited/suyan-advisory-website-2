@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyan Advisory Group Ltd. | Premier Agribusiness & Public Sector Consultancy in Kenya</title>
+    <meta name="description" content="Suyan Advisory Group is a premier Kenyan consultancy specializing in Agri-Finance De-Risking, MTEF/BETA Alignment, and Resource Mobilization for high-impact programs across Eastern Africa.">
+    <meta name="keywords" content="Kenyan consultancy, Agri-Finance, MTEF, BETA Alignment, Resource Mobilization, Agribusiness Development, Kenya">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Color Palette: Primary Green (#2E7D32), Accent Gold (#FBC02D), Dark Gray (#424242) */
+        
+        body { 
+            font-family: 'Open Sans', Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f7f7f7; 
+            color: #333; 
+            line-height: 1.6; /* Improved readability */
+        }
+        
+        header { 
+            background: #2E7D32; 
+            color: white; 
+            padding: 50px 20px; /* Slightly more padding */
+            text-align: center; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Professional shadow */
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 44px; /* Slightly larger */
+            font-weight: 700; 
+        }
+        header p { 
+            font-size: 20px; 
+            margin-top: 12px; 
+            font-weight: 400;
+        }
+
+        .section { 
+            padding: 60px 10%; 
+            background: white; 
+            margin-bottom: 20px; 
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Subtle separation */
+        }
+        .section h2 { 
+            color: #2E7D32; 
+            font-size: 32px; /* Slightly larger for emphasis */
+            margin-bottom: 25px; 
+            border-bottom: 2px solid #FBC02D; /* Accent line */
+            padding-bottom: 10px;
+        }
+        
+        .services-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Increased min size for better mobile layout */
+            gap: 30px; /* Increased gap */
+        }
+        .service-card { 
+            background: #f1f1f1; 
+            padding: 25px; 
+            border-radius: 8px; 
+            transition: transform 0.3s ease; /* Hover effect prep */
+        }
+        .service-card:hover {
+            transform: translateY(-5px); /* Lift card on hover */
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+        .service-card h3 { 
+            margin-top: 0; 
+            color: #2E7D32; 
+            font-size: 20px;
+        }
+        
+        .why-choose-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .why-choose-list li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #eee;
+        }
+        .why-choose-list li::before {
+            content: "✅"; /* Use an emoji for descriptive lists */
+            margin-right: 15px;
+        }
+
+        .cta { 
+            background: #FBC02D; 
+            padding: 50px 20px; 
+            text-align: center; 
+        }
+        .cta h2 { 
+            color: #424242; 
+            margin-bottom: 25px; 
+            font-size: 30px;
+        }
+        .cta a { 
+            background: #2E7D32; 
+            color: white; 
+            padding: 16px 32px; 
+            border-radius: 5px; 
+            text-decoration: none; 
+            font-size: 18px; 
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        .cta a:hover {
+            background: #1B5E20; /* Darker green on hover */
+        }
+
+        footer { 
+            background: #424242; 
+            color: #ddd; 
+            text-align: center; 
+            padding: 30px; 
+            font-size: 14px; 
+        }
+        .contact-info { /* Improved visibility for contact */
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        /* Basic Responsiveness */
+        @media (max-width: 768px) {
+            .section {
+                padding: 40px 5%;
+            }
+            header h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Suyan Advisory Group Ltd.</h1>
+    <p>Unlocking Growth, Delivering Impact</p>
+</header>
+
+<section class="section" id="who-we-are">
+    <h2>Who We Are</h2>
+    <p>
+        Suyan Advisory Group Ltd. is a **premier Kenyan consultancy firm** specializing in agribusiness development,
+        agricultural finance systems, public-sector alignment, and resource mobilization for high-impact programs
+        across Eastern Africa. With **17+ years of senior-level expertise**, we help institutions strengthen value chains,
+        unlock funding, improve governance, and deliver measurable development outcomes tailored to the regional context.
+    </p>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Core Services</h2>
+    <div class="services-grid">
+
+        <div class="service-card">
+            <h3>Agri-Finance De-Risking</h3>
+            <p>Designing climate-smart, risk-adjusted lending models and strengthening credit portfolio management for banks, MFIs, SACCOs, and development projects.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>MTEF/BETA Alignment & Strategic Planning</h3>
+            <p>Ensuring institutional strategic plans meet **GoK (Government of Kenya) requirements**, enabling budget approvals, policy alignment, and performance contract compliance (Crucial for public sector entities).</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Integrated Resource Mobilization Strategy</h3>
+            <p>Comprehensive funding strategies that blend grants, Public-Private Partnerships (PPPs), CSR partnerships, and specialized **climate finance** solutions for sustainable institutional growth.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Value Chain Performance & Market Linkages</h3>
+            <p>Market systems development, cooperative strengthening, **SME competitiveness enhancement**, and actionable value chain diagnostics for improved market access.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>MEL Systems & Executive Oversight</h3>
+            <p>Designing robust Monitoring, Evaluation & Learning (**MEL**) frameworks and data systems for compliance and measurable results in donor-funded programs across Africa.</p>
+        </div>
+        
+    </div>
+</section>
+
+<section class="section" id="why-us">
+    <h2>Why Choose Us</h2>
+    <ul class="why-choose-list">
+        <li>17 years of senior-level expertise in agribusiness and public-sector programs</li>
+        <li>Proven management of **KES 800M+** agricultural credit portfolio</li>
+        <li>Deep experience in both government and donor-funded systems</li>
+        <li>Strong networks across counties, cooperatives, and national institutions</li>
+        <li>Solutions grounded in local context and global best practices</li>
+    </ul>
+</section>
+
+<section class="cta">
+    <h2>Partner With Us Today</h2>
+    <p>Let us help you unlock growth, strengthen systems, and deliver measurable impact.</p>
+    <a href="mailto:info@suyanadvisory.com">Contact Us Now</a>
+</section>
+
+<footer>
+    © 2025 Suyan Advisory Group Ltd.
+    <div class="contact-info">
+        Kajiado County, Kenya | Phone: +254 711 797 103 
+    </div>
+</footer>
+
+</body>
+</html>
